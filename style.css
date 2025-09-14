@@ -1,0 +1,170 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Inter", sans-serif;
+}
+
+/* Navbar */
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+}
+
+.menu {
+  display: flex;
+  list-style: none;
+  gap: 40px;
+}
+
+.menu li a {
+  color: #505050;
+  text-decoration: none;
+  position: relative;
+  transition: color 0.3s;
+}
+
+.menu li a::after {
+  content: "";
+  position: absolute;
+  bottom: -4px;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background: #000;
+  transition: width 0.3s ease;
+}
+
+.menu li a:hover {
+  color: #000;
+}
+
+.menu li a:hover::after {
+  width: 100%;
+}
+
+.logo {
+  font-size: 20px;
+  font-weight: 400;
+}
+
+/* Banner */
+.banner {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    padding: 10px 0px;
+    background-color: #f7f6f0;
+    margin: auto;
+  
+}
+
+.banner-side-1,
+.banner-side-2 {
+    display: flex;
+    flex-direction: row;
+    gap: 25px;
+}
+
+.banner-side {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.banner-text {
+  text-align: center;
+  max-width: 400px;
+}
+
+.banner-text h1 {
+  font-size: 36px;
+  margin-bottom: 15px;
+}
+
+.banner-text hr {
+  width: 200px;
+  margin: 10px auto;
+  border: 1px solid #000;
+}
+
+.banner-text p {
+  font-size: 16px;
+  line-height: 24px;
+}
+
+/* Sections */
+.collections,
+.best-seller {
+  width: 80%;
+  margin: auto;
+  padding: 60px 0;
+}
+
+.collections h2,
+.best-seller h2 {
+  text-align: center;
+  font-size: 32px;
+  margin-bottom: 40px;
+}
+
+.cards {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.card {
+  background: #fff;
+  border-radius: 10px;
+  padding: 20px;
+  text-align: center;
+  transition: 0.3s;
+  cursor: pointer;
+  max-width: 260px;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+}
+
+.card img {
+  width: 100%;
+  height: auto;
+  margin-bottom: 15px;
+}
+
+.card h3 {
+  margin-bottom: 15px;
+  font-size: 20px;
+}
+
+.card button {
+  border: none;
+  background: #f7f6f0;
+  padding: 8px 20px;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.card button:hover {
+  background: #ffcc00;
+}
+
+/* Best seller text */
+.item-name {
+  font-size: 16px;
+  margin-bottom: 8px;
+  color: #333;
+}
+
+.price {
+  font-size: 16px;
+  color: #777;
+}
